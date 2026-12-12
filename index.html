@@ -7,10 +7,10 @@
     <title>Abhiroop Ajith</title>
 
     <meta name="description"
-        content="Abhiroop Ajith — PhD student in Robotics Engineering at WPI. Learning world models and symbolic abstractions for long-horizon robot manipulation." />
+        content="Abhiroop Ajith — PhD candidate in Robotics Engineering at WPI. Learning world models and symbolic abstractions for long-horizon robot manipulation." />
     <meta property="og:title" content="Abhiroop Ajith" />
     <meta property="og:description"
-        content="PhD student in Robotics Engineering at WPI. Learning world models and symbolic abstractions for long-horizon robot manipulation." />
+        content="PhD candidate in Robotics Engineering at WPI. Learning world models and symbolic abstractions for long-horizon robot manipulation." />
     <meta property="og:image" content="https://abhiroopajith.github.io/figs/me.jpg" />
     <meta property="og:url" content="https://abhiroopajith.github.io/" />
     <meta property="og:type" content="website" />
@@ -18,11 +18,6 @@
 
     <link rel="icon" type="image/x-icon"
         href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap"
-        rel="stylesheet">
 
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-DPH2YST3Z6"></script>
@@ -33,394 +28,12 @@
         gtag('config', 'G-DPH2YST3Z6');
     </script>
 
-    <style>
-        :root {
-            --accent: #AC2B37;
-            --accent-dark: #8A222C;
-            --text: #222222;
-            --text-secondary: #444444;
-            --text-muted: #767676;
-            --rule: #e5e5e5;
-        }
-
-        * {
-            box-sizing: border-box;
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        body {
-            margin: 0;
-            padding: 0;
-            background: #ffffff;
-            color: var(--text);
-            font-family: 'Source Sans 3', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
-            font-size: 17px;
-            line-height: 1.65;
-        }
-
-        .container {
-            max-width: 960px;
-            margin: 0 auto;
-            padding: 0 24px 60px;
-        }
-
-        a {
-            color: var(--accent);
-            text-decoration: none;
-        }
-
-        a:hover {
-            color: var(--accent-dark);
-            text-decoration: underline;
-        }
-
-        nav {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 6px 28px;
-            padding: 18px 0;
-            border-bottom: 1px solid var(--rule);
-            font-size: 0.95rem;
-            font-weight: 600;
-        }
-
-        nav a {
-            color: var(--text-secondary);
-        }
-
-        nav a:hover {
-            color: var(--accent);
-            text-decoration: none;
-        }
-
-        /* ---------- About ---------- */
-        #about {
-            display: flex;
-            align-items: flex-start;
-            gap: 40px;
-            padding: 48px 0 8px;
-        }
-
-        #about-text {
-            flex: 1;
-            min-width: 0;
-        }
-
-        #about h1 {
-            font-size: 2.1rem;
-            font-weight: 700;
-            margin: 0 0 2px;
-            letter-spacing: -0.01em;
-            color: var(--accent);
-        }
-
-        #tagline {
-            color: var(--text-secondary);
-            margin-bottom: 4px;
-        }
-
-        #contact-links {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 4px 18px;
-            margin-top: 4px;
-            font-size: 0.98rem;
-            font-weight: 600;
-        }
-
-        #cv-date {
-            color: var(--text-muted);
-            font-size: 0.85rem;
-            margin-top: 4px;
-        }
-
-        #about p {
-            margin: 0 0 16px;
-            color: var(--text-secondary);
-        }
-
-        #portrait {
-            flex-shrink: 0;
-            width: 226px;
-        }
-
-        #portrait img {
-            width: 100%;
-            display: block;
-            border-radius: 8px;
-        }
-
-        /* ---------- Sections ---------- */
-        section {
-            padding-top: 8px;
-        }
-
-        h2 {
-            font-size: 1.35rem;
-            font-weight: 700;
-            margin: 36px 0 18px;
-            padding-top: 28px;
-            border-top: 1px solid var(--rule);
-        }
-
-        /* ---------- News ---------- */
-        .news-row {
-            display: flex;
-            gap: 18px;
-            margin-bottom: 10px;
-        }
-
-        .news-date {
-            flex-shrink: 0;
-            width: 96px;
-            color: var(--accent);
-            font-weight: 700;
-            font-size: 1rem;
-            line-height: 1.65;
-        }
-
-        .news-text {
-            color: var(--text-secondary);
-        }
-
-        /* ---------- Publications ---------- */
-        .pub {
-            display: flex;
-            gap: 28px;
-            margin-bottom: 34px;
-        }
-
-        .pub-thumb {
-            flex-shrink: 0;
-            width: 40%;
-            max-width: 360px;
-        }
-
-        .pub-thumb img,
-        .pub-thumb video {
-            width: 100%;
-            height: auto;
-            object-fit: contain;
-            display: block;
-            border-radius: 6px;
-            border: 1px solid var(--rule);
-        }
-
-        .pub-body {
-            flex: 1;
-            min-width: 0;
-        }
-
-        .pub-title {
-            font-weight: 700;
-            font-size: 1.02rem;
-            line-height: 1.4;
-            display: inline-block;
-            margin-bottom: 4px;
-        }
-
-        .pub-authors {
-            color: var(--text-secondary);
-            font-size: 0.95rem;
-            margin: 2px 0;
-        }
-
-        .me {
-            font-weight: 700;
-            color: var(--text);
-        }
-
-        .pub-venue {
-            font-style: italic;
-            color: var(--accent);
-            font-weight: 600;
-            font-size: 0.95rem;
-            margin: 2px 0;
-        }
-
-        .pub-tldr {
-            color: var(--text-secondary);
-            font-size: 0.95rem;
-            margin: 6px 0 4px;
-        }
-
-        .pub-links {
-            font-size: 0.92rem;
-            margin-top: 4px;
-        }
-
-        .pub-links .sep {
-            color: #cccccc;
-            margin: 0 7px;
-        }
-
-        .pub-note {
-            color: var(--text-muted);
-            font-size: 0.88rem;
-        }
-
-        /* ---------- Patents ---------- */
-        .patent {
-            margin-bottom: 26px;
-        }
-
-        .patent-title {
-            font-weight: 700;
-            font-size: 1.02rem;
-            margin-bottom: 2px;
-        }
-
-        .patent-meta {
-            color: var(--text-muted);
-            font-size: 0.92rem;
-            margin: 2px 0;
-        }
-
-        .patent-inventors {
-            color: var(--text-secondary);
-            font-size: 0.95rem;
-            margin: 2px 0;
-        }
-
-        /* ---------- Service ---------- */
-        #service ul {
-            list-style: none;
-            padding: 0;
-            margin: 0;
-        }
-
-        #service li {
-            margin-bottom: 8px;
-            color: var(--text-secondary);
-        }
-
-        /* ---------- Footer ---------- */
-        footer {
-            margin-top: 56px;
-            padding-top: 24px;
-            border-top: 1px solid var(--rule);
-            text-align: center;
-            color: var(--text-muted);
-            font-size: 0.88rem;
-        }
-
-        /* ---------- Mobile ---------- */
-        @media (max-width: 700px) {
-            body {
-                font-size: 16px;
-            }
-
-            nav {
-                display: grid;
-                grid-template-columns: repeat(5, 1fr);
-                gap: 4px;
-                padding: 8px 0;
-                font-size: 0.875rem;
-                text-align: center;
-            }
-
-            nav a {
-                padding: 12px 0;
-            }
-
-            #about {
-                display: grid;
-                grid-template-columns: minmax(0, 1fr) 96px;
-                gap: 0 20px;
-                padding-top: 24px;
-            }
-
-            #about-text {
-                display: contents;
-            }
-
-            #about h1 {
-                grid-column: 1;
-                align-self: end;
-                font-size: clamp(1.5rem, 6vw, 1.85rem);
-                line-height: 1.2;
-                margin-bottom: 8px;
-            }
-
-            #tagline {
-                grid-column: 1;
-                align-self: start;
-                margin-bottom: 0;
-            }
-
-            #portrait {
-                grid-column: 2;
-                grid-row: 1 / 3;
-                width: 96px;
-            }
-
-            #about p,
-            #contact-links,
-            #cv-date {
-                grid-column: 1 / -1;
-            }
-
-            #about p:first-of-type {
-                margin-top: 24px;
-            }
-
-            #contact-links {
-                display: grid;
-                grid-template-columns: repeat(6, 1fr);
-                gap: 0 8px;
-                text-align: center;
-            }
-
-            #contact-links a {
-                grid-column: span 2;
-                padding: 10px 0;
-            }
-
-            #contact-links a:nth-last-child(-n + 2) {
-                grid-column: span 3;
-            }
-
-            #cv-date {
-                text-align: center;
-            }
-
-            .pub {
-                flex-direction: column;
-                gap: 14px;
-            }
-
-            .pub-thumb {
-                width: 100%;
-                max-width: 420px;
-                align-self: center;
-            }
-
-            .news-row {
-                flex-direction: column;
-                gap: 0;
-                margin-bottom: 14px;
-            }
-
-            .news-date {
-                width: auto;
-            }
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-            html {
-                scroll-behavior: auto;
-            }
-        }
-    </style>
+    <link rel="stylesheet" href="styles.css">
 </head>
 
-<body>
+<body id="about">
     <div class="container">
-        <nav>
+        <nav aria-label="Page sections">
             <a href="#about">About</a>
             <a href="#news">News</a>
             <a href="#research">Research</a>
@@ -428,90 +41,109 @@
             <a href="#service">Service</a>
         </nav>
 
-        <div id="about">
-            <div id="about-text">
-                <h1>Abhiroop Ajith</h1>
-                <div id="tagline">PhD Student at WPI</div>
+        <header class="profile">
+            <h1>Abhiroop Ajith</h1>
+            <img class="portrait" src="figs/me_portrait.jpg" alt="Abhiroop Ajith" width="800" height="1000">
+            <div class="bio">
                 <p>
-                    I am a third-year PhD student in Robotics Engineering at
-                    Worcester Polytechnic Institute, advised by
-                    <a href="https://cchamzas.com/">Prof. Constantinos Chamzas</a> and part of the
-                    <a href="https://elpislab.org/">ELPIS Lab</a>, where my research focuses on learning world models
-                    and symbolic abstractions for long-horizon robot manipulation.
+                    I’m a third-year PhD candidate in Robotics Engineering at Worcester Polytechnic Institute (WPI), advised by
+                    <a href="https://cchamzas.com/">Prof. Constantinos Chamzas</a> in the
+                    <a href="https://elpislab.org/">ELPIS Lab</a>. My research focuses on how robots can learn
+                    world models and symbolic abstractions from images to plan multi-step manipulation tasks.
                 </p>
                 <p>
-                    During my PhD, I interned with
-                    <a href="https://scholar.google.com.au/citations?user=AvvaaJcAAAAJ&hl=en">Eugen Solowjow</a>'s team
-                    at Siemens in Berkeley, California, working on self-supervised video pretraining for robotics.
-                    Before starting my PhD, I worked with the same team on robotic manipulation for manufacturing.
-                    I contributed to
-                    visual and tactile inspection of aircraft components with Boeing, CMU, and GelSight, and textile
-                    manipulation with Levi's and Bluewater Defense. These projects advanced technologies from TRL 3
-                    to TRL 7, with support from the ARM Institute via the Department of Defense and NIST.
+                    At Siemens in Berkeley, I worked with
+                    <a href="https://scholar.google.com.au/citations?user=AvvaaJcAAAAJ&hl=en">Eugen Solowjow</a>’s
+                    team on self-supervised video pretraining for robotics. I also helped build robotic prototypes
+                    for inspecting aircraft components and manipulating textiles as part of ARM Institute projects
+                    supported by the U.S. Department of Defense.
                 </p>
-                <div id="contact-links">
-                    <a href="mailto:aajith@wpi.edu">Email</a>
-                    <a href="cv/Abhiroop_CV_2026.pdf">CV</a>
-                    <a href="https://scholar.google.com/citations?user=LiDMFt4AAAAJ&hl=en">Google
-                        Scholar</a>
-                    <a href="https://github.com/AbhiroopAjith">GitHub</a>
-                    <a href="https://www.linkedin.com/in/abhiroopajith">LinkedIn</a>
-                </div>
-                <div id="cv-date">CV last updated: October 23, 2026</div>
             </div>
-            <div id="portrait">
-                <img src="figs/me_portrait.jpg" alt="Portrait of Abhiroop Ajith" />
+            <div class="contact-links">
+                <a href="mailto:aajith@wpi.edu">Email</a>
+                <a href="cv/Abhiroop_CV_2026.pdf" title="CV updated October 23, 2026">CV</a>
+                <a href="https://scholar.google.com/citations?user=LiDMFt4AAAAJ&hl=en" aria-label="Google Scholar">Scholar</a>
+                <a href="https://github.com/AbhiroopAjith">GitHub</a>
+                <a href="https://www.linkedin.com/in/abhiroopajith">LinkedIn</a>
             </div>
-        </div>
+        </header>
 
         <section id="news">
             <h2>News</h2>
+            <div class="news-row">
+                <div class="news-date">Dec 2026</div>
+                <div class="news-text">Our <a href="#pocket-trap">paper on first-order visual world models</a>
+                    is under review.</div>
+            </div>
             <div class="news-row">
                 <div class="news-date">Oct 2026</div>
                 <div class="news-text">Received the CoRL Travel Award.</div>
             </div>
             <div class="news-row">
                 <div class="news-date">Sep 2026</div>
-                <div class="news-text">Our paper "<a href="https://arxiv.org/pdf/2606.06832">STRIPS-WM: Learning Grounded Propositional STRIPS-style World
-                    Models from Images</a>" was accepted at CoRL 2026!</div>
+                <div class="news-text">Our paper <a href="https://arxiv.org/pdf/2606.06832">STRIPS-WM</a>
+                    was accepted at CoRL 2026!</div>
             </div>
-            <div class="news-row">
-                <div class="news-date">Jun 2026</div>
-                <div class="news-text">Joined Siemens as a Research Intern, working on self-supervised video
-                    pretraining for robotics.</div>
-            </div>
-            <div class="news-row">
-                <div class="news-date">Sep 2025</div>
-                <div class="news-text">The preprint of our paper "<a href="https://arxiv.org/pdf/2509.14460">Learning Discrete Abstractions for Visual
-                    Rearrangement Tasks Using Vision-Guided Graph Coloring</a>" is available.</div>
-            </div>
-            <div class="news-row">
-                <div class="news-date">Apr 2025</div>
-                <div class="news-text">Received the SIGBED Student Travel Award ($2,000) and the Glenn Yee Travel
-                    Award ($450).</div>
-            </div>
-            <div class="news-row">
-                <div class="news-date">Mar 2025</div>
-                <div class="news-text">Our paper "<a href="https://arxiv.org/pdf/2503.00249">Robotic Automation in Apparel Manufacturing</a>" was accepted at CASE
-                    2025.</div>
-            </div>
-            <div class="news-row">
-                <div class="news-date">Jan 2025</div>
-                <div class="news-text">Our paper "<a href="https://arxiv.org/pdf/2503.07762">Multi-layer Motion Planning with Kinodynamic and Spatio-Temporal
-                    Constraints</a>" was accepted at HSCC 2025.</div>
-            </div>
-            <div class="news-row">
-                <div class="news-date">Aug 2024</div>
-                <div class="news-text">Started my PhD at Worcester Polytechnic Institute.</div>
-            </div>
+            <details>
+                <summary>Earlier news</summary>
+                <div class="news-row">
+                    <div class="news-date">Jun 2026</div>
+                    <div class="news-text">Joined Siemens as a Research Intern, working on self-supervised video
+                        pretraining for robotics.</div>
+                </div>
+                <div class="news-row">
+                    <div class="news-date">Sep 2025</div>
+                    <div class="news-text">The preprint of our paper "<a href="https://arxiv.org/pdf/2509.14460">Learning Discrete Abstractions for Visual
+                        Rearrangement Tasks Using Vision-Guided Graph Coloring</a>" is available.</div>
+                </div>
+                <div class="news-row">
+                    <div class="news-date">Apr 2025</div>
+                    <div class="news-text">Received the SIGBED Student Travel Award ($2,000) and the Glenn Yee Travel
+                        Award ($450).</div>
+                </div>
+                <div class="news-row">
+                    <div class="news-date">Mar 2025</div>
+                    <div class="news-text">Our paper "<a href="https://arxiv.org/pdf/2503.00249">Robotic Automation in Apparel Manufacturing</a>" was accepted at CASE
+                        2025.</div>
+                </div>
+                <div class="news-row">
+                    <div class="news-date">Jan 2025</div>
+                    <div class="news-text">Our paper "<a href="https://arxiv.org/pdf/2503.07762">Multi-layer Motion Planning with Kinodynamic and Spatio-Temporal
+                        Constraints</a>" was accepted at HSCC 2025.</div>
+                </div>
+                <div class="news-row">
+                    <div class="news-date">Aug 2024</div>
+                    <div class="news-text">Started my PhD at Worcester Polytechnic Institute.</div>
+                </div>
+            </details>
         </section>
 
         <section id="research">
             <h2>Research</h2>
 
+            <div class="pub" id="pocket-trap">
+                <a class="pub-thumb" href="https://arxiv.org/pdf/2612.09464">
+                    <video muted loop playsinline loading="lazy" preload="metadata" width="800" height="500"
+                        poster="figs/pocket-trap.jpg"
+                        aria-label="Simulated robot moves a can aside, pushes a cracker box through, then puts the can back">
+                        <source src="figs/pocket-trap.mp4" type="video/mp4">
+                    </video>
+                </a>
+                <div class="pub-body">
+                    <a class="pub-title" href="https://arxiv.org/pdf/2612.09464">
+                        Learning First-Order Symbolic Visual World Models for Multi-Skill Robot Manipulation
+                    </a>
+                    <div class="pub-authors"><span class="me">Abhiroop Ajith</span>, Constantinos Chamzas</div>
+                    <div class="pub-venue">Under review</div>
+                    <div class="pub-links">
+                        <a href="https://arxiv.org/pdf/2612.09464">arXiv</a>
+                    </div>
+                </div>
+            </div>
+
             <div class="pub">
                 <a class="pub-thumb" href="https://arxiv.org/pdf/2606.06832">
-                    <img src="figs/fsq-jepa_thumb.png" loading="lazy"
+                    <img src="figs/fsq-jepa_thumb.png" loading="lazy" width="1050" height="880"
                         alt="STRIPS-WM: current and next state observations of a robot workspace encoded by student-teacher encoders">
                 </a>
                 <div class="pub-body">
@@ -520,21 +152,15 @@
                     </a>
                     <div class="pub-authors"><span class="me">Abhiroop Ajith</span>, Constantinos Chamzas</div>
                     <div class="pub-venue">Conference on Robot Learning (CoRL), 2026</div>
-                    <div class="pub-tldr">
-                        Learns propositional STRIPS-style world models grounded in images — binary predicates and
-                        operators with sparse preconditions and effects — enabling classical planning directly from
-                        novel start and goal images.
-                    </div>
                     <div class="pub-links">
-                        <a href="https://arxiv.org/pdf/2606.06832">arXiv</a><span class="sep">/</span>
-                        <a href="figs/fsq-jepa_thumb.png">View figure</a>
+                        <a href="https://arxiv.org/pdf/2606.06832">arXiv</a>
                     </div>
                 </div>
             </div>
 
             <div class="pub">
                 <a class="pub-thumb" href="https://arxiv.org/pdf/2609.30715">
-                    <video autoplay muted loop playsinline preload="metadata"
+                    <video muted loop playsinline loading="lazy" preload="metadata" width="640" height="360"
                         aria-label="RoboMonitor robot execution monitoring demonstration">
                         <source src="figs/robomonitor_reel_packing.mp4" type="video/mp4">
                     </video>
@@ -548,20 +174,16 @@
                         Tingji Zhao, Yash Shahapurkar, Brian Zhu, Melih Erdogan, Ted Krubasik, Constantinos Chamzas,
                         Eugen Solowjow</div>
                     <div class="pub-venue">Under review</div>
-                    <div class="pub-tldr">
-                        Learns from robot videos to monitor execution phases, detect failures, and recognize task
-                        completion with limited labeled data, supporting closed-loop execution and recovery.
-                    </div>
                     <div class="pub-links">
-                        <a href="https://arxiv.org/pdf/2609.30715">arXiv</a><span class="sep">/</span>
-                        <a href="figs/robomonitor.mp4">Watch demo</a>
+                        <a href="https://arxiv.org/pdf/2609.30715">arXiv</a>
                     </div>
                 </div>
             </div>
 
             <div class="pub">
                 <a class="pub-thumb" href="https://arxiv.org/pdf/2509.14460">
-                    <video autoplay muted loop playsinline preload="metadata">
+                    <video muted loop playsinline loading="lazy" preload="metadata" width="640" height="360"
+                        aria-label="Rope rearrangement">
                         <source src="figs/vggc_rope.mp4" type="video/mp4">
                     </video>
                 </a>
@@ -572,10 +194,6 @@
                     </a>
                     <div class="pub-authors"><span class="me">Abhiroop Ajith</span>, Constantinos Chamzas</div>
                     <div class="pub-venue">Under review</div>
-                    <div class="pub-tldr">
-                        Casts state abstraction as vision-guided graph coloring, learning discrete symbolic states for
-                        visual rearrangement tasks.
-                    </div>
                     <div class="pub-links">
                         <a href="https://arxiv.org/pdf/2509.14460">arXiv</a>
                     </div>
@@ -584,7 +202,8 @@
 
             <div class="pub">
                 <a class="pub-thumb" href="https://arxiv.org/pdf/2503.07762">
-                    <video autoplay muted loop playsinline preload="metadata">
+                    <video muted loop playsinline loading="lazy" preload="metadata" width="1000" height="600"
+                        aria-label="Motion planning with time constraints">
                         <source src="figs/sst_stl.mp4" type="video/mp4">
                     </video>
                 </a>
@@ -595,13 +214,9 @@
                     <div class="pub-authors">Jeel Chatrola*, <span class="me">Abhiroop Ajith</span>*, Kevin Leahy,
                         Constantinos Chamzas <span class="pub-note">(* equal contribution)</span></div>
                     <div class="pub-venue">ACM Hybrid Systems: Computation and Control (HSCC), 2025</div>
-                    <div class="pub-tldr">
-                        A multi-layer planner that satisfies signal temporal logic specifications under kinodynamic
-                        constraints.
-                    </div>
                     <div class="pub-links">
-                        <a href="https://arxiv.org/pdf/2503.07762">arXiv</a><span class="sep">/</span>
-                        <a href="https://dl.acm.org/doi/pdf/10.1145/3716863.3718041">Paper</a><span class="sep">/</span>
+                        <a href="https://arxiv.org/pdf/2503.07762">arXiv</a>
+                        <a href="https://dl.acm.org/doi/pdf/10.1145/3716863.3718041">Paper</a>
                         <a href="https://github.com/elpis-lab/LG-SST-STL">Code</a>
                     </div>
                 </div>
@@ -609,7 +224,8 @@
 
             <div class="pub">
                 <a class="pub-thumb" href="https://arxiv.org/pdf/2503.00249">
-                    <video autoplay muted loop playsinline preload="metadata">
+                    <video muted loop playsinline loading="lazy" preload="metadata" width="1224" height="480"
+                        aria-label="Robotic fabric handling and sewing">
                         <source src="figs/sewing.mp4" type="video/mp4">
                     </video>
                 </a>
@@ -622,12 +238,8 @@
                         Solowjow <span class="pub-note">(* equal contribution)</span></div>
                     <div class="pub-venue">IEEE International Conference on Automation Science and Engineering (CASE),
                         2025</div>
-                    <div class="pub-tldr">
-                        A robotic system for fabric handling and automated sewing, developed in collaboration with
-                        Levi's, Bluewater Defense, and Sewbo.
-                    </div>
                     <div class="pub-links">
-                        <a href="https://arxiv.org/pdf/2503.00249">arXiv</a><span class="sep">/</span>
+                        <a href="https://arxiv.org/pdf/2503.00249">arXiv</a>
                         <a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11163876">Paper</a>
                     </div>
                 </div>
@@ -635,7 +247,8 @@
 
             <div class="pub">
                 <a class="pub-thumb" href="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10341590">
-                    <video autoplay muted loop playsinline preload="metadata">
+                    <video muted loop playsinline loading="lazy" preload="metadata" width="1280" height="720"
+                        aria-label="Robotic surface inspection">
                         <source src="figs/tactile.mp4" type="video/mp4">
                     </video>
                 </a>
@@ -648,14 +261,9 @@
                         Justinian Rosca, Wenzhen Yuan</div>
                     <div class="pub-venue">IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS),
                         2023</div>
-                    <div class="pub-tldr">
-                        Combines visual and tactile perception for robotic defect inspection of large aircraft
-                        components, with Boeing, CMU, and GelSight.
-                    </div>
                     <div class="pub-links">
-                        <a href="https://arxiv.org/pdf/2309.04590">arXiv</a><span class="sep">/</span>
-                        <a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10341590">Paper</a><span
-                            class="sep">/</span>
+                        <a href="https://arxiv.org/pdf/2309.04590">arXiv</a>
+                        <a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10341590">Paper</a>
                         <a href="https://zenodo.org/records/8327713">Dataset</a>
                     </div>
                 </div>
@@ -709,10 +317,38 @@
         </section>
 
         <footer>
-            Abhiroop Ajith &middot; Robotics Engineering, Worcester Polytechnic Institute
+            <span>Abhiroop Ajith &middot; Worcester Polytechnic Institute</span>
+            <a href="#about">Back to top ↑</a>
         </footer>
     </div>
 
+    <script>
+        const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+        const videos = document.querySelectorAll('.pub-thumb video');
+        const observer = new IntersectionObserver(entries => {
+            for (const { target, isIntersecting } of entries) {
+                if (!isIntersecting || motion.matches) {
+                    target.pause();
+                    continue;
+                }
+                target.play().catch(error => {
+                    // Leave the still frame in place when the browser blocks autoplay.
+                    if (error.name !== 'NotAllowedError' && error.name !== 'AbortError') console.error(error);
+                });
+            }
+        });
+
+        function updatePlayback() {
+            observer.disconnect();
+            for (const video of videos) {
+                if (motion.matches) video.pause();
+                else observer.observe(video);
+            }
+        }
+
+        motion.addEventListener('change', updatePlayback);
+        updatePlayback();
+    </script>
 </body>
 
 </html>
